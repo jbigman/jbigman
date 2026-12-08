@@ -1,10 +1,10 @@
 ## Hi, I'm Jérémie 👋
 
-Full-stack **TypeScript** developer (NestJS · Next.js · MongoDB · PostgreSQL), 12+ years of experience in Java, C# and JavaScript teams.
+Full-stack **TypeScript** developer (Node.js · NestJS · React · Next.js · MongoDB · PostgreSQL), 15+ years of experience, including 10 years at Thales in Java, C# and JavaScript Scrum teams.
 I build, deploy and run my own products end to end — from API design to self-hosted production (Docker, Coolify, CI/CD).
 
-📍 **Open to full-remote positions or on-site in Nantes, France**
-📄 Resume: [French](https://jbigman.github.io/cv-nextjs) · [English](https://jbigman.github.io/cv-nuxt) — same resume built twice, with Next.js and Nuxt ([repo](https://github.com/jbigman/cv-nextjs) / [repo](https://github.com/jbigman/cv-nuxt))
+📍 **Freelance, available from January 2027 — remote or on-site around Rennes, France (± 1 h)**
+📄 Resume (French): [jbigman.github.io/cv-nuxt](https://jbigman.github.io/cv-nuxt) — built with Nuxt and deployed with GitHub Actions ([repo](https://github.com/jbigman/cv-nuxt))
 💼 [LinkedIn](https://www.linkedin.com/in/jeremiegambin) · [Website](https://jbigman.github.io)
 
 ## Projects
@@ -17,14 +17,18 @@ I build, deploy and run my own products end to end — from API design to self-h
 
 **[Gamewisher.com](https://gamewisher.com)** — Mobile game search engine, recommendations and community (founder & sole developer)
 `TypeScript` `NestJS` `MongoDB` `Next.js` `Scraping` `Google Auth`
-- 13,000+ games indexed from Google Play and the App Store
+- 12,500+ games indexed from Google Play and the App Store
 - [Discord community](https://discord.gg/myvqHMaE8x)
 
+**[Eruditor](https://eruditor.gamewisher.com)** — Multiplayer game: reveal a hidden Wikipedia article word by word, in 3 languages
+`TypeScript` `NestJS` `MongoDB` `Next.js` `fastText` `Discord Activity`
+
 All projects are self-hosted on a VPS with Docker & Coolify.
+Since late 2026 I also develop with **Claude Code**, with custom skills for production operations.
 
 ## Open source
 - [google-play-scraper](https://github.com/facundoolano/google-play-scraper) — Led the [ESM migration](https://github.com/facundoolano/google-play-scraper/pull/651), [added new app fields](https://github.com/facundoolano/google-play-scraper/pull/648) (pre-registration, early access, discounts…) and fixed the test suite (5 merged PRs).
-- [app-store-scraper](https://github.com/facundoolano/aptHub Actions CI and fixed thetests](https://github.com/facundoolano/app-store-scraper/pull/196).
+- [app-store-scraper](https://github.com/facundoolano/app-store-scraper) — [Set up GitHub Actions CI and fixed the tests](https://github.com/facundoolano/app-store-scraper/pull/196).
 
 ## Beyond code
 - 🎥 Mobile gaming content creator — Taf jeux mobile
