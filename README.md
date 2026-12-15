@@ -20,7 +20,7 @@ I build, deploy and run my own products end to end — from API design to self-h
 - 12,500+ games indexed from Google Play and the App Store
 - [Discord community](https://discord.gg/myvqHMaE8x)
 
-**[Eruditor](https://eruditor.gamewisher.com)** — Multiplayer game: reveal a hidden Wikipedia article word by word, in 3 languages
+**[Foggywords](https://foggywords.gamewisher.com)** — Multiplayer game: reveal a hidden Wikipedia article word by word, in 3 languages
 `TypeScript` `NestJS` `MongoDB` `Next.js` `fastText` `Discord Activity`
 
 All projects are self-hosted on a VPS with Docker & Coolify.
